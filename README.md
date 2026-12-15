@@ -1,8 +1,10 @@
 # JasnyGwint — portfolio
 
-Poprawiam układy stron WordPress i piszę skrypty w Pythonie oraz PowerShellu. Możesz mi zlecić poprawkę strony na telefonie, automatyzację pracy z plikami albo prosty raport. Do rozwiązania dodaję krótką instrukcję, jak je uruchomić i sprawdzić.
+Poprawiam strony na WordPressie i piszę skrypty w Pythonie i PowerShellu, które upraszczają powtarzalne zadania. Na Linuksie uruchamiam usługi przez Docker Compose, dbam o trwały zapis danych i sprawdzam logi, gdy coś nie działa. Integruję też gotowe modele AI z aplikacjami, np. do tłumaczenia napisów przez LM Studio i zwiększania płynności wideo za pomocą RIFE.
 
 ## Wybrane prace
 
+- [Odtwarzacz Windows z interpolacją RIFE](05-rife.md) — WinUI, libmpv, RIFE, DirectML.
+- [Docker Compose: wdrożenia i utrzymanie](06-docker.md) — Debian, Docker Compose, TrueNAS, SMB.
 
 Opisy obejmują projekty własne i próbki techniczne. Dane oraz rysunki przykładowe są oznaczone w odpowiednich pracach.
