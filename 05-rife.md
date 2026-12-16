@@ -1,6 +1,6 @@
-# Odtwarzacz Windows z interpolacją RIFE
+# MediaFlow: natywny odtwarzacz Windows z RIFE
 
-W odtwarzaczu WinUI z libmpv zintegrowałem model RIFE przez DirectML. Na 12-sekundowej próbce HEVC 4K SDR uzyskałem 60 kl./s z 24 kl./s bez zgubionych klatek. Sprawdziłem też przewijanie i powrót do odtwarzania bez RIFE.
+MediaFlow to natywny odtwarzacz dla Windows zbudowany w WinUI 3 i korzystający z libmpv. RIFE przez DirectML jest jedną z jego funkcji, nie osobnym odtwarzaczem. Na 12-sekundowej próbce HEVC 4K SDR uzyskałem 60 kl./s z 24 kl./s bez zgubionych klatek. Sprawdziłem też przewijanie i powrót do odtwarzania bez RIFE.
 
 
 **Narzędzia:** WinUI, libmpv, RIFE, DirectML.
