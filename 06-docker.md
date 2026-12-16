@@ -6,7 +6,13 @@ Napisałem też Electric Blue Updates, panel do podglądu kontenerów i wersji o
 
 ![Electric Blue Updates: kontenery i harmonogram na danych demonstracyjnych](assets/electric-blue-updates-demo.png)
 
-**Narzędzia:** Debian, Docker Compose, TrueNAS, SMB, Python, Flask, SQLite, HTML, CSS, JavaScript.
+## Zarządzanie usługami w Portainerze
+
+Do bieżącego podglądu kontenerów i usług używam również Portainera. Poniżej dwa środowiska Docker w jednym widoku: środowisko lokalne oraz Debian podłączony przez agenta. Portainer to gotowe narzędzie, które skonfigurowałem; Electric Blue Updates to osobny panel, który napisałem.
+
+![Portainer: dwa środowiska Docker, adresy i szczegóły infrastruktury zasłonięte](assets/portainer-dwa-srodowiska.png)
+
+**Narzędzia:** Debian, Docker Compose, Portainer, TrueNAS, SMB, Python, Flask, SQLite, HTML, CSS, JavaScript.
 
 Zrzut przedstawia widok demonstracyjny z przykładowymi danymi. Nie udostępniam dostępu do działającego panelu.
 
